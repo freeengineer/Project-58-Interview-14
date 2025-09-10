@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.box {
+  display: grid;
+  place-items: center;
+  margin-top: 20rem;
+}
+
+ul {
+  line-height: 2;
+}
